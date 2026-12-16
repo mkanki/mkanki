@@ -3,16 +3,15 @@
 
 Welcome to my GitHub profile! 
 
+## 👩🏽‍💻 About Me
+
 I'm a research scientist who has found a new passion for working with data in every way -  data modelling, analytics and visualisation
 
-## 👩🏽‍💻 About Me
-🌍 Improving Health Literacy: I am passionate about strengthening disease prevention and early intervention in healthcare
+🌍 Healthcare is interconnected: Chronic disease is growing, and it reaches far beyond just the patient to our hospitals, workforce, ecomony and loved ones. I am passionate about strengthening disease prevention and early intervention in healthcare as well as overall health literacy around the world.
 
-🏥 Healthcare is interconnected: Chronic disease is growing, and it reaches far beyond just the patient to our hospitals, workforce, ecomony and loved ones 
+📊 What I believe: The biggest barrier to health progress is not a shortage of ideas but a lack of representative data and the ability to turn it into reliable, actionable knowledge. 
 
-📊 What I believe: The biggest barrier to health progress is not a shortage of ideas but a lack of representative data and the ability to turn it into reliable, actionable knowledge 
-
-🩺 Why Data Science? This explosion in data & AI gives us a massive opportunity to inform policy like never before and empower people to make better decisions about their own health
+🩺 Why Data Science? This explosion in data & AI gives us a massive opportunity to inform policy like never before and empower people to make better decisions about their own health!
 
 🚀 Sharing every part of my journey down to the literature, business intelligence, experimental design, statistics, ML algorithms, and data analytics  
 
