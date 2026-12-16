@@ -1,5 +1,5 @@
 # Hi there, I'm Monica! 👋
-#### Research scientist building a career in health data science & analytics
+#### Research scientist transitioning into health data science & analytics
 
 Welcome to my GitHub profile! 
 
