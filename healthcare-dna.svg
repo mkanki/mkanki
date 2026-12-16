@@ -1,0 +1,16 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220">
+<defs>
+<linearGradient id="dna" x1="0" x2="1">
+<stop offset="0%" stop-color="#247F83"/>
+<stop offset="100%" stop-color="#75BFC0"/>
+</linearGradient>
+</defs>
+<g fill="none" stroke="url(#dna)" stroke-width="4">
+<path d="M20 25 C240 25 240 195 450 195 S660 25 880 25"/>
+<path d="M20 195 C240 195 240 25 450 25 S660 195 880 195"/>
+</g>
+<g stroke="#4389B5" stroke-width="3">
+<path d="M100 45 L100 175 M180 80 L180 140 M260 140 L260 80 M340 175 L340 45 M420 195 L420 25 M500 175 L500 45 M580 140 L580 80 M660 80 L660 140 M740 45 L740 175 M820 25 L820 195"/>
+</g>
+</svg>
