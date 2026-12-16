@@ -1,3 +1,11 @@
+<p align="center">
+  <img src="assets/healthcare-dna.svg" width="100%">
+</p>
+
+
+
+
+
 # Hi there, I'm Monica! 👋
 #### Research scientist transitioning into health data science & analytics
 
